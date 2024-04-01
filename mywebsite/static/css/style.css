@@ -676,4 +676,8 @@ p{
     /*    top:15px;*/
     /*}*/
 
+    .contact-form-container .btn-primary{
+        width: 50px;
+    }
+
 }
