@@ -24,14 +24,6 @@ We welcome contributions from the community! If you'd like to contribute to Code
 
 For more information on how to contribute, please refer to our [Contribution Guidelines](CONTRIBUTING.md).
 
-## Feedback
-
-We value your feedback! If you have any suggestions, feature requests, or questions, please don't hesitate to [contact us](mailto:feedback@codersparadise.com).
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ---
 
 Happy coding!
