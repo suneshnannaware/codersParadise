@@ -20,7 +20,7 @@ html, body {
 
 /*-------------NEW NAV BAR ----------------*/
 body{
-    background-color: #f9f9f9;
+
     margin-top: 80px;
 }
 html{
@@ -169,6 +169,11 @@ h1{
     font-weight: 600;
     text-transform: uppercase;
 }
+
+#text{
+    font-family: Truculenta;
+}
+
 p{
     font-size: 14px;
     line-height: 18px;
@@ -180,7 +185,6 @@ p{
 /*----------------------------------------------------------------------------------*/
 /* Style for the Write to Us section */
 .write-to-us {
-    background-color: #f9f9f9; /* Background color */
     padding: 50px 0; /* Add padding to create space around the content */
     text-align: center; /* Center-align the content */
     height: 500px;
