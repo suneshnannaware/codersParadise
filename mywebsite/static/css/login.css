@@ -2,9 +2,16 @@
 
 /* Center the form vertically and horizontally */
 .login-container {
-    background-image: url('../images/dot-grid.jpg');
-    background-size: cover; /* Ensure the image covers the entire container */
-    background-position: center;
+    --dot-bg: white;
+    --dot-color: lightgray;
+    --dot-size: 2px;
+    --dot-space: 22px;
+    background:
+            linear-gradient(90deg, var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
+            linear-gradient(var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
+            var(--dot-color);
+
+
     height: 100vh; /* Set height to fill the viewport */
     display: flex;
     justify-content: center;
