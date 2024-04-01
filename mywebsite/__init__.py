@@ -3,7 +3,7 @@ import os
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
 from os import path
-from flask_login import login_manager, LoginManager
+from flask_login import LoginManager
 from dotenv import load_dotenv
 
 load_dotenv(".env")
