@@ -1,0 +1,508 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Truculenta:opsz,wght@12..72,100..900&display=swap');
+
+*{
+    font-family: "Truculenta", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hidden {
+    display: none;
+}
+
+html, body {
+    height: 100%;
+    margin:0;
+}
+
+/*-------------NEW NAV BAR ----------------*/
+body{
+    overflow-x: hidden;
+}
+
+header{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    z-index: 9999;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 15px 15px rgba(0,0,0,0.05);
+}
+header .logo-title {
+    color: black;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5em;
+}
+.group{
+    display: flex;
+    align-items: center;
+
+
+}
+header ul {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+}
+
+header ul li {
+    list-style: none;
+
+}
+
+header ul li a{
+    position: relative;
+    text-decoration: none;
+    font-size: 1em;
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+/*---------NAV HOVER---------*/
+
+header ul li a:hover {
+    color: #7195AC; /* Change text color on hover */
+}
+
+header ul li a::before{
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    background: #E5A492;
+    transform: scaleX(0);
+    transition: transform 0.5s ease-in-out;
+    transform-origin: right;
+}
+
+header ul li a:hover::before{
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+header .search {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    z-index: 10;
+    cursor: pointer;
+}
+.searchBox{
+    position: absolute;
+    right: -100%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items:center;
+    padding: 0 30px;
+    transition: 0.5s ease-in-out;
+}
+.searchBox.active{
+    right: 0;
+}
+.searchBox input{
+    width: 100%;
+    border: none;
+    outline:none;
+    height: 50px;
+    color: black;
+    font-size: 1.25em;
+    /*background: #cccccc;*/
+    border-bottom: 1px solid rgba(0,0,0,0.5);
+}
+.bi-search{
+    position: relative;
+    left: 30px;
+    top: 2.5px;
+    transition: 0.5s ease-in-out;
+}
+
+.bi-search.active{
+    left: 0;
+}
+
+.bi-x{
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+    scale: 1;
+}
+.bi-x.active{
+    opacity: 1;
+    visibility: visible;
+    transition: 0.5s;
+}
+
+.bi-list{
+    position: relative;
+    display: none;
+
+}
+
+/*------------------------------------------*/
+h1{
+    font-size: 25px;
+    line-height: 32px;
+    color: black;
+    font-family: Roboto;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+p{
+    font-size: 14px;
+    line-height: 18px;
+    color: black;
+    font-family: Roboto;
+}
+
+/* Style for the Write to Us section */
+.write-to-us {
+    background-color: #f9f9f9; /* Background color */
+    padding: 50px 0; /* Add padding to create space around the content */
+    text-align: center; /* Center-align the content */
+}
+
+.write-to-us h2 {
+    font-size: 2em; /* Adjust heading font size */
+    margin-bottom: 20px; /* Add margin below the heading */
+}
+
+.write-to-us p {
+    font-size: 1.2em; /* Adjust paragraph font size */
+    margin-bottom: 20px; /* Add margin below the paragraph */
+}
+
+.write-to-us .btn {
+    padding: 10px 20px; /* Add padding to the button */
+    font-size: 1.2em; /* Adjust button font size */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+    background-color: cadetblue; /* Button background color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Add border radius */
+    transition: background-color 0.3s; /* Smooth transition on hover */
+}
+
+.write-to-us .btn:hover {
+    background-color: #E5A492; /* Change background color on hover */
+    color: white;
+    border-color: black;
+}
+
+/*-----------contact------------*/
+
+#contact-container {
+    background-image: url('../images/cut.jpg');
+    background-size: cover;
+    background-position: center;
+    padding-top: 150px; /* Add top padding to create space */
+    padding-bottom: 50px; /* Add bottom padding to create space */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.contact-form-container .form-group {
+    width: 50%; /* Adjust width as needed */
+
+    margin: 0 auto;
+}
+
+#contact-container h1 {
+    font-size: 2.5em; /* Adjust heading font size */
+    margin-bottom: 20px; /* Add bottom margin to create space */
+    text-align: center;
+}
+
+#contact-container p {
+    font-size: 1.2em; /* Adjust paragraph font size */
+    text-align: center; /* Center align the paragraph */
+    margin-bottom: 30px; /* Add bottom margin to create space */
+}
+
+.contact-form-container {
+    /*background-color: rgba(255, 255, 255, 0.8); !* Transparent white background *!*/
+    width: 80%; /* Adjust width as needed */
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); !* Optional: Add a subtle shadow *!*/
+    /*border: 2px solid black; !* Add black border *!*/
+}
+
+.subheading-container {
+    text-align: center;
+}
+
+.subheading {
+    display: inline-block; /* Ensure span takes only required width */
+}
+
+.contact-form-container #contactForm{
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+
+.contact-form-container label {
+    font-weight: bold; /* Make labels bold */
+}
+.contact-form-container input[type="text"],
+.contact-form-container input[type="email"],
+.contact-form-container input[type="tel"],
+.contact-form-container textarea {
+    width: 100%; /* Make inputs and textarea 100% width minus padding */
+    padding: 15px; /* Add padding */
+    margin-bottom: 20px; /* Add bottom margin to create space */
+    background-color: #F6F2F2;
+    border: 1px solid #E5A492; /* Add border */
+    border-radius: 25px; /* Add border radius */
+}
+
+.contact-form-container textarea {
+    width: 100%; /* Make textarea 100% width minus padding */
+    padding: 15px; /* Add padding */
+    margin-bottom: 20px; /* Add bottom margin to create space */
+    border: 1px solid #E5A492;
+    border-radius: 25px; /* Add border radius */
+}
+
+.contact-form-container .text-right{
+    width: 20%;
+    margin: 0 auto;
+}
+
+.contact-form-container .btn-primary {
+    width: 100%; /* Make button full width */
+    padding: 10px; /* Add padding */
+    border: none; /* Remove border */
+    border-radius: 10px; /* Add border radius */
+    background-color: #C3725D; /* Button background color */
+    color: #fff; /* Text color */
+    font-weight: bold; /* Make text bold */
+    cursor: pointer; /* Add cursor pointer */
+}
+
+.contact-form-container .btn-primary:hover {
+    background-color: white;
+    color: #C3725D; /* Change background color on hover */
+}
+/*---------------------------------------------------------------*/
+
+
+/*---------------------------------------------------------------*/
+/*About*/
+
+/* Style for the background section */
+#background-section {
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0; /* Adjust padding as needed */
+}
+
+/* Transparent container for the About Us content */
+.about-container {
+    position: relative;
+}
+
+/* About section layout */
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* About content */
+.about-content {
+    flex: 1;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.7); /* Transparent white background */
+    border: 2px solid black; /* Add black border */
+
+}
+
+/* About image */
+.about-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* About section heading */
+.about-content h1 {
+    font-size: 2em; /* Adjust heading font size */
+    font-family: Truculenta;
+}
+
+/* About section paragraphs */
+.about-content p {
+    font-size: 1.1em; /* Adjust paragraph font size */
+    margin-bottom: 20px; /* Add bottom margin */
+    font-family: Truculenta;
+}
+
+
+
+/*------------------------------------------------------------------*/
+.user-circle {
+    display: flex;
+    align-items: center; /* Align items vertically */
+    margin-right: 20px; /* Adjust margin as needed */
+    z-index: 11; /* Ensure the user circle is above the menu toggle */
+}
+
+.user-avatar {
+    width: 40px; /* Set the width of the avatar */
+    height: 40px; /* Set the height of the avatar */
+    border-radius: 50%; /* Ensure it's a circle */
+    background-color: #ccc; /* Set the background color */
+    text-align: center;
+    line-height: 40px; /* Center the text vertically */
+    font-size: 20px; /* Adjust font size as needed */
+    color: #fff; /* Set the text color */
+    text-transform: uppercase; /* Convert text to uppercase */
+}
+
+.user-circle .user-avatar:hover {
+    background-color: grey;
+}
+
+/*--------Sections------------------------*/
+
+/* Responsive*/
+@media screen and (max-width: 1386px) {
+
+}
+
+@media screen and (max-width: 1299px) {
+
+}
+
+@media screen and (min-width: 992px) and (max-width: 1100px) {
+
+}
+
+@media screen and (max-width: 800px) {
+    header .logo-title {
+        color: black;
+        text-decoration: none;
+        font-size: 1.5em;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5em;
+        margin: 0 auto;
+        display: block;
+        text-align: center;
+    }
+    .bi-search{
+        left: 0;
+    }
+
+    .bi-list {
+        display: block;
+        font-size: 2em;
+        cursor: pointer;
+        z-index: 10;
+    }
+    .bi-list.hidden {
+        z-index: -1; /* Lower z-index value when hidden */
+    }
+    header .navigation{
+        position: absolute;
+        opacity: 0;
+        visibility: hidden;
+        left: 100%;
+
+    }
+    header.open .navigation{
+        top: 70px;
+        opacity: 1;
+        visibility: visible;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        background: #E6E0E0;
+        width: 100%;
+        height: calc(100vh - 80px);
+        padding: 40px;
+        border-top: 1px solid rgba(0,0,0,0.05);
+
+    }
+    header.open .navigation li a{
+        font-size: 1.25em;
+
+    }
+    .user-circle {
+        position: absolute;
+        right: 100px;
+        display: flex;
+        align-items: center; /* Align items vertically */
+        margin-right: 20px; /* Adjust margin as needed */
+        z-index: 11; /* Ensure the user circle is above the menu toggle */
+    }
+
+    .contact-form-container .form-group {
+        width: 90%; /* Adjust width for smaller screens */
+    }
+}
+
+@media screen and (max-width: 991px) {
+    #text{
+        font-size: 2rem;
+    }
+}
+{
+/* Adjust font size of h2 for smaller screens */
+.sec h2 {
+    font-size: 2em;
+}
+
+/* Center the h2 vertically on smaller screens */
+.sec {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+}
+
+
+@media screen and (max-width: 769px) {
+
+
+    header.open .navigation{
+        top: 70px;
+    }
+}
+@media screen and (max-width: 580px) {
+
+
+    header .logo-title {
+        color: black;
+        text-decoration: none;
+        font-size: 1.1em;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5em;
+    }
+}
+
+@media screen and (max-width: 481px) {
+    /*.bi-search{*/
+    /*    top:15px;*/
+    /*}*/
+
+}

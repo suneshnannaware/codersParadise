@@ -1,0 +1,160 @@
+{% extends "header.html" %} {% block title %}
+Coder's Paradise
+{% endblock %}
+
+{% block content %}
+
+
+<section class="main-parallax">
+
+    <h1 id="text">Coder's Paradise</h1>
+    <img src="static/images/codemid.png" id="img4">
+</section>
+
+
+<section class="sec" id="journey-id">
+    <div class="container">
+        <h2>
+            Welcome to Coder's Paradise!
+        </h2>
+        <p>Your One Stop Desitnation To Learn Coding For Free.</p>
+        <a href="/signup" class="journey-link">Start Your Journey</a>
+    </div>
+</section>
+
+<!--card mixin-->
+
+<section id="python" class="language-section">
+    <div class="mixin-container alternate">
+        <div class="card-container">
+            <div class="card alternate">
+                <a href="/python">
+                    <div class="card--display">
+                        <div class="image-container"> <!-- Center the image -->
+                            <img src="static/images/py.png" alt="Python Icon"> <!-- Static image as the icon -->
+                        </div>
+                        <h2>Python</h2>
+                    </div>
+                    <div class="card--hover">
+                        <h2>Python</h2>
+                        <p>Python is a powerful, versatile programming language.
+                            Python's simple, easy to learn syntax emphasizes readability and therefore reduces the cost of program maintenance.</p>
+
+                        <p class="link">Learn Python</p>
+                    </div>
+                </a>
+                <div class="card--border"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="cpp" class="language-section">
+    <div class="mixin-container alternate">
+        <div class="card-container">
+            <div class="card alternate">
+                <a href="/cpp">
+                    <div class="card--display">
+                        <div class="image-container"> <!-- Center the image -->
+
+                            <img src="static/images/cpp.png" alt="cpp Icon"> <!-- Static image as the icon -->
+                        </div>
+                        <h2>C++</h2>
+                    </div>
+                    <div class="card--hover">
+                        <h2>C++</h2>
+                        <p>C++ is a general-purpose programming language.</p>
+                        <p> A declaration specifies a unique name for the entity, along with information about its type and other characteristics. </p>
+                        <p class="link">Learn C++</p>
+                    </div>
+                </a>
+                <div class="card--border"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Add similar sections for other languages -->
+<section id="java" class="language-section">
+    <div class="mixin-container alternate">
+        <div class="card-container">
+            <div class="card alternate">
+                <a href="/java">
+                    <div class="card--display">
+                        <div class="image-container"> <!-- Center the image -->
+
+                            <img src="static/images/java.png" alt="java Icon"> <!-- Static image as the icon -->
+                        </div>
+                        <h2>Java</h2>
+                    </div>
+                    <div class="card--hover">
+                        <h2>Java</h2>
+                        <p>Java is a class-based, object-oriented programming language.</p>
+                        <p class="link">Learn Java</p>
+                    </div>
+                </a>
+                <div class="card--border"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="c" class="language-section">
+    <div class="mixin-container">
+        <div class="card-container">
+            <div class="card">
+                <a href="/c">
+                    <div class="card--display">
+                        <div class="image-container"> <!-- Center the image -->
+
+                            <img src="static/images/c.png" alt="c Icon"> <!-- Static image as the icon -->
+                        </div>
+                        <h2>C</h2>
+                    </div>
+                    <div class="card--hover">
+                        <h2>C</h2>
+                        <p>C is a general-purpose, procedural programming language developed by Dennis Ritchie at Bell Labs.
+                         It was created in the 1970s by Dennis Ritchie, and remains very widely used and influential.</p>
+                        <p class="link">Learn C</p>
+                    </div>
+                </a>
+                <div class="card--border"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="html" class="language-section">
+    <div class="mixin-container">
+        <div class="card-container">
+            <div class="card">
+                <a href="/ht">
+                    <div class="card--display">
+                        <div class="image-container"> <!-- Center the image -->
+                            <img src="static/images/html.png" alt="ht Icon"> <!-- Static image as the icon -->
+                        </div>
+                        <h2>HTML</h2>
+                    </div>
+                    <div class="card--hover">
+                        <h2>HTML</h2>
+                        <p>HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.</p>
+                        <p> It defines the content and structure of web content.</p>
+                        <p class="link">Learn HTML</p>
+                    </div>
+                </a>
+                <div class="card--border"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact section -->
+<section class="write-to-us">
+    <div class="container">
+        <h2>Write to Us</h2>
+        <p>If you prefer to email us directly, click the button below:</p>
+        <a href="mailto:info@codersparadise.com" class="btn btn-secondary">Email Us</a>
+    </div>
+</section>
+{% include "base.html" %}
+{% endblock %}

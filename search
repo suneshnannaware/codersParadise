@@ -1,0 +1,106 @@
+{% extends "header.html" %} {% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+
+<section class="main-parallax">
+
+    <h1 id="text">Coder's Paradise</h1>
+    <img src="static/images/codemid.png" id="img4">
+</section>
+
+
+<section class="sec">
+    <div class="container">
+    <h2>
+        Welcome to Coder's Paradise!
+    </h2>
+    <p>Your One Stop Desitnation To Learn Coding For Free.</p>
+    <a href="#" class="journey-link">Start Your Journey</a>
+        </div>
+</section>
+
+<section id="python" class="language-section">
+    <div class="container">
+        <div class="image-container">
+            <img src="static/images/py.png" alt="Python Image">
+        </div>
+        <div class="content-container">
+            <div class="floating-container">
+                <h2>Python</h2>
+                <p>Python is a high-level, interpreted programming language known for its simplicity and readability.</p>
+                <a href="/python" class="bordered-link">Learn Python</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="cpp" class="language-section">
+    <div class="container alternate">
+        <div class="content-container">
+            <div class="floating-container">
+                <h2>C++</h2>
+                <p>C++ is a general-purpose programming language created as an extension of the C programming language.</p>
+                <a href="/cpp" class="bordered-link">Learn C++</a>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="static/images/cpp.png" alt="C++ Image">
+        </div>
+    </div>
+</section>
+
+<section id="c" class="language-section">
+    <div class="container">
+        <div class="image-container">
+            <img src="static/images/letter-c.png" alt="C Image">
+        </div>
+        <div class="content-container">
+            <div class="floating-container">
+                <h2>C</h2>
+                <p>C is a general-purpose, procedural programming language developed by Dennis Ritchie at Bell Labs.</p>
+                <a href="/c" class="bordered-link">Learn C</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="java" class="language-section">
+    <div class="container alternate">
+        <div class="content-container">
+            <div class="floating-container">
+                <h2>Java</h2>
+                <p>Java is a class-based, object-oriented programming language designed to have as few implementation dependencies as possible.</p>
+                <a href="/java" class="bordered-link">Learn Java</a>
+            </div>
+        </div>
+        <div class="image-container">
+            <img src="static/images/java.png" alt="Java Image">
+        </div>
+    </div>
+</section>
+
+<section id="html" class="language-section">
+    <div class="container">
+        <div class="image-container">
+            <img src="static/images/html.png" alt="Android Image">
+        </div>
+        <div class="content-container">
+            <div class="floating-container">
+                <h2>HTML</h2>
+                <p>HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.</p>
+                <a href="/ht" class="bordered-link">Learn HTML</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="write-to-us">
+    <div class="container">
+        <h2>Write to Us</h2>
+        <p>If you prefer to email us directly, click the button below:</p>
+        <a href="mailto:info@codersparadise.com" class="btn btn-secondary">Email Us</a>
+    </div>
+</section>{% include "base.html" %}
+{% endblock %}

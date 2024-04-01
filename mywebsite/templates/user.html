@@ -1,0 +1,58 @@
+{% extends "header.html" %}
+{% block title %}
+Coder's Paradise | Dashboard
+{% endblock %}
+
+{% block content %}
+
+<section id="user-section">
+    <div class="user-container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h1>Hi, {{ current_user.username }}</h1>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-3">
+                <!-- Dashboard Navigation -->
+                <div class="user-card">
+                    <div class="user-card-header">Dashboard</div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><a href="#" id="myAccountLink">My Account</a></li>
+                        <li class="list-group-item"><a href="#" id="myLearningLink">My Learning</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <!-- User Information -->
+                <div id="myAccountSection">
+                    <div class="user-card">
+                        <div class="user-card-header">My Account</div>
+                        <div class="user-card-body">
+                            <h5 class="card-title">Name:</h5>
+                            <p class="card-text">{{ current_user.username }}</p>
+                            <h5 class="card-title">Email:</h5>
+                            <p class="card-text">{{ current_user.email }}</p>
+                            <!-- Display additional user information here -->
+                            <!-- Add an "Edit" button to update user information -->
+                            <button id="deleteAccountBtn" class="btn btn-danger">Delete Account</button>
+
+                        </div>
+                    </div>
+                </div>
+                <div id="myLearningSection" style="display: none;">
+                    <div class="user-card">
+                        <div class="user-card-header">My Learning</div>
+                        <div class="user-card-body">
+                            <!-- Add content for My Learning section here -->
+                            <!-- Example content: -->
+                            <p>You haven't started learning yet. Get started now!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% include "base.html" %}
+{% endblock %}

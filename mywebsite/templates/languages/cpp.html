@@ -1,0 +1,113 @@
+{% extends "header.html" %}
+
+{% block title %}
+Coder's Paradise | C++ Programming
+{% endblock %}
+
+{% block content %}
+
+<div class="floating-wrapper">
+    <div class="floating-container">
+        <h1>C++ Programming</h1>
+    </div>
+    <div class="floating-container">
+        <div class="section-container">
+            <!-- C++ info section -->
+            <section class="section-left">
+                <div class="inner-div">
+                    <h2 class="highlight-text">C++</h2>
+                    <p>
+                        C++ is a powerful general-purpose programming language created by Bjarne Stroustrup as an extension of the C programming language. C++ provides a combination of high-level features suitable for application development and low-level capabilities essential for system programming.
+                        C++ is known for its efficiency, performance, and flexibility, making it a popular choice for developing a wide range of software applications, including operating systems, games, embedded systems, and high-performance applications.
+                        <span class="text-trendy-underline">C++ is an object-oriented programming (OOP) language, which means it emphasizes the use of classes and objects to model real-world entities. It supports features such as encapsulation, inheritance, and polymorphism, allowing developers to create modular, reusable, and maintainable code.</span>
+                        C++ also supports generic programming, which enables developers to write code that works with any data type, enhancing code reusability and flexibility.
+                        <span class="text-trendy-underline">C++ features strong static typing, which helps catch errors at compile time and ensures efficient memory management through features like pointers and manual memory allocation and deallocation.</span>
+                        Despite its complexity, C++ offers a rich standard library that provides a wide range of functions and classes for common programming tasks, such as file I/O, string manipulation, and container classes.
+                        <span class="text-trendy-underline">C++ is widely used in industries such as finance, gaming, telecommunications, and aerospace due to its performance, control, and ability to interact closely with hardware.</span>
+                    </p>
+                    <hr>
+                    <h4 class="highlight-text">Key Features:</h4>
+                    <ul>
+                        <li>
+                            <strong>Efficiency and Performance:</strong> C++ is known for its efficiency and performance, making it suitable for developing high-performance applications.
+                        </li>
+                        <li>
+                            <strong>Object-Oriented Programming:</strong> C++ follows an object-oriented programming paradigm, emphasizing modularity, reusability, and encapsulation.
+                        </li>
+                        <li>
+                            <strong>Generic Programming:</strong> C++ supports generic programming, allowing developers to write code that works with any data type.
+                        </li>
+                        <li>
+                            <strong>Strong Static Typing:</strong> C++ features strong static typing, helping catch errors at compile time and ensuring efficient memory management.
+                        </li>
+                        <li>
+                            <strong>Rich Standard Library:</strong> C++ provides a rich standard library with functions and classes for common programming tasks.
+                        </li>
+                    </ul>
+
+                    <hr>
+                    <h4 class="highlight-text">Domains Used In</h4>
+                    <ul>
+                        <li>System Programming</li>
+                        <li>Game Development</li>
+                        <li>Embedded Systems</li>
+                        <li>High-Performance Applications</li>
+                        <li>Financial Systems</li>
+                        <li>Telecommunications</li>
+                        <li>Aerospace</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div style="padding-top: 20px;"></div>
+
+            <!-- Links section -->
+            <section class="link-section">
+                <!-- Links to download C++ -->
+                <div class="links-container">
+                    <div class="link-column">
+                        <h4>Download</h4>
+                        <a href="https://www.gnu.org/software/gcc/" target="_blank">Download C++</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>IDE</h4>
+                        <a href="https://code.visualstudio.com/" target="_blank">C++ IDE</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Compiler</h4>
+                        <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank">C++ Compiler</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources section -->
+            <section class="resources-section">
+                <div class="res-container">
+                    <h2 class="doc-heading">Resources</h2>
+                    <!-- Resource boxes -->
+                    <div class="box-container">
+                        <div class="box course-box">
+                            <h3>Free Courses</h3>
+                            <a href="https://www.codecademy.com/learn/learn-c-plus-plus" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box book-box">
+                            <h3>Free E-Books</h3>
+                            <a href="https://www.learncpp.com/" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box youtube-box">
+                            <h3>Videos</h3>
+                            <a href="https://www.youtube.com/playlist?list=PLLYz8uHU480j37APNXBdPz7YzAi4XlQUF" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box docs-box">
+                            <h3>Docs</h3>
+                            <a href="https://en.cppreference.com/w/" class="btn" target="_blank">Go</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+{% include "base.html" %}
+{% endblock %}

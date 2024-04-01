@@ -1,0 +1,110 @@
+{% extends "header.html" %}
+
+{% block title %}
+Coder's Paradise | HTML
+{% endblock %}
+
+{% block content %}
+
+<div class="floating-wrapper">
+    <div class="floating-container">
+        <h1>HTML Programming</h1>
+    </div>
+    <div class="floating-container">
+        <div class="section-container">
+            <!-- HTML info section -->
+            <section class="section-left">
+                <div class="inner-div">
+                    <h2 class="highlight-text">HTML</h2>
+                    <p>
+                        HTML (Hypertext Markup Language) is the standard markup language used to create and design web pages. It provides a structure for web documents by using a system of tags and attributes to define various elements such as headings, paragraphs, images, links, and more.
+                        HTML documents are interpreted by web browsers to render web pages, enabling users to view content and interact with websites on the internet.
+                        <span class="text-trendy-underline">HTML follows a hierarchical structure known as the Document Object Model (DOM), where elements are nested within each other to create a tree-like representation of the document.</span>
+                        HTML is often combined with CSS (Cascading Style Sheets) and JavaScript to enhance the appearance and functionality of web pages. CSS is used for styling and layout, while JavaScript is used for interactivity and dynamic behavior.
+                        <span class="text-trendy-underline">Key features of HTML include its simplicity, ease of use, and platform independence. HTML documents can be created and edited using simple text editors or specialized HTML editors.</span>
+                        HTML5, the latest version of HTML, introduces new elements, attributes, and APIs that enhance the capabilities of web development, such as multimedia support, canvas drawing, geolocation, and offline web applications.
+                    </p>
+                    <hr>
+                    <h4 class="highlight-text">Key Features:</h4>
+                    <ul>
+                        <li>
+                            <strong>Structure:</strong> HTML provides a structured format for creating web documents, defining elements such as headings, paragraphs, lists, and more.
+                        </li>
+                        <li>
+                            <strong>Interactivity:</strong> HTML supports interactive elements such as forms, buttons, and links, allowing users to interact with web pages.
+                        </li>
+                        <li>
+                            <strong>Compatibility:</strong> HTML documents are compatible with all modern web browsers, ensuring consistent rendering across different platforms and devices.
+                        </li>
+                        <li>
+                            <strong>Accessibility:</strong> HTML supports accessibility features such as semantic markup and ARIA roles, making web content accessible to users with disabilities.
+                        </li>
+                        <li>
+                            <strong>Integration:</strong> HTML can be integrated with other web technologies such as CSS and JavaScript to create dynamic and visually appealing web pages.
+                        </li>
+                    </ul>
+
+                    <hr>
+                    <h4 class="highlight-text">Domains Used In</h4>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Frontend Development</li>
+                        <li>Web Design</li>
+                        <li>Content Creation</li>
+                        <li>And more.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div style="padding-top: 20px;"></div>
+
+            <!-- Links section -->
+            <section class="link-section">
+                <!-- Links to learn HTML -->
+                <div class="links-container">
+                    <div class="link-column">
+                        <h4>Tutorial</h4>
+                        <a href="https://www.w3schools.com/html/" target="_blank">HTML Tutorial</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Editor</h4>
+                        <a href="https://atom-editor.cc/" target="_blank">HTML Editor</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Validator</h4>
+                        <a href="https://validator.w3.org/" target="_blank">HTML Validator</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources section -->
+            <section class="resources-section">
+                <div class="res-container">
+                    <h2 class="doc-heading">Resources</h2>
+                    <!-- Resource boxes -->
+                    <div class="box-container">
+                        <div class="box course-box">
+                            <h3>Free Courses</h3>
+                            <a href="https://www.udemy.com/topic/html/" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box book-box">
+                            <h3>Free E-Books</h3>
+                            <a href="https://enlear.academy/free-ebooks-for-web-developers-76e971cfc3b0" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box youtube-box">
+                            <h3>Videos</h3>
+                            <a href="https://www.youtube.com/playlist?list=PLoYCgNOIyGAB_8_iq1cL8MVeun7cB6eNc" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box docs-box">
+                            <h3>Docs</h3>
+                            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" class="btn" target="_blank">Go</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+{% include "base.html" %}
+{% endblock %}

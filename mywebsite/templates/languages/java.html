@@ -1,0 +1,119 @@
+{% extends "header.html" %}
+
+{% block title %}
+Coder's Paradise | Java
+{% endblock %}
+
+{% block content %}
+
+<div class="floating-wrapper">
+    <div class="floating-container">
+        <h1>Java Programming</h1>
+    </div>
+    <div class="floating-container">
+        <div class="section-container">
+            <!-- Java info section -->
+            <section class="section-left">
+                <div class="inner-div">
+                    <h2 class="highlight-text">Java</h2>
+                    <p>
+                        Java is a high-level, object-oriented programming language developed by Sun Microsystems (now owned by Oracle Corporation) in the mid-1990s. It is known for its platform independence, which means that Java programs can run on any device that has a Java Virtual Machine (JVM) installed.
+                        Java's syntax is similar to that of C++, making it easy for developers who are familiar with C or C++ to learn. However, Java eliminates certain complex features of C++ such as pointers and operator overloading, making it simpler and safer to use.
+                        <span class="text-trendy-underline">Java's platform independence is achieved through its "write once, run anywhere" (WORA) principle. This means that once a Java program is compiled into bytecode, it can run on any device that has a JVM, regardless of the underlying hardware or operating system.</span>
+                        Java is widely used in various domains, including web development, mobile app development (Android), enterprise software development, scientific computing, and more. It is also the primary language used for developing Android applications, making it an essential skill for mobile app developers.
+                        <span class="text-trendy-underline">Key features of Java include its simplicity, platform independence, object-oriented nature, robustness, security, and extensive standard library. Java's rich ecosystem of tools, frameworks, and libraries further enhances its capabilities and productivity.</span>
+                        Java is often used in large-scale enterprise applications due to its scalability, reliability, and maintainability. Its strong typing and compile-time checking help identify errors early in the development process, reducing the likelihood of runtime errors in production.
+                    </p>
+                    <hr>
+                    <h4 class="highlight-text">Key Features:</h4>
+                    <ul>
+                        <li>
+                            <strong>Platform Independence:</strong> Java programs can run on any device with a Java Virtual Machine (JVM), making them platform-independent.
+                        </li>
+                        <li>
+                            <strong>Object-Oriented:</strong> Java follows an object-oriented programming paradigm, emphasizing modularity, reusability, and encapsulation.
+                        </li>
+                        <li>
+                            <strong>Robustness:</strong> Java's strong typing, compile-time checking, and exception handling contribute to its robustness and reliability.
+                        </li>
+                        <li>
+                            <strong>Security:</strong> Java's built-in security features, such as sandboxing and bytecode verification, help protect against malicious code.
+                        </li>
+                        <li>
+                            <strong>Scalability:</strong> Java is suitable for developing small applets to large-scale enterprise applications, thanks to its scalability and flexibility.
+                        </li>
+                        <li>
+                            <strong>Rich Standard Library:</strong> Java's extensive standard library provides pre-built modules and classes for common tasks, reducing development time and effort.
+                        </li>
+                    </ul>
+
+                    <hr>
+                    <h4 class="highlight-text">Domains Used In</h4>
+                    <ul>
+                        <li>Web development (backend)</li>
+                        <li>Mobile app development (Android)</li>
+                        <li>Enterprise software development</li>
+                        <li>Scientific computing</li>
+                        <li>Big data processing</li>
+                        <li>Game development</li>
+                        <li>And more.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div style="padding-top: 20px;"></div>
+
+            <!-- Links section -->
+            <section class="link-section">
+                <!-- Links to download Java -->
+                <div class="links-container">
+                    <div class="link-column">
+                        <h4>Download</h4>
+                        <a href="https://www.oracle.com/in/java/technologies/downloads/">Download Java</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>IDE</h4>
+                        <a href="https://www.eclipse.org/downloads/">Java IDE</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Compiler</h4>
+                        <a href="https://www.jdoodle.com/online-java-compiler">Java Compiler</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources section -->
+            <section class="resources-section">
+                <div class="res-container">
+                    <h2 class="doc-heading">Resources</h2>
+                    <!-- Resource boxes -->
+                    <div class="box-container">
+                        <div class="box course-box">
+                            <i class="bi bi-globe"></i>
+                            <h3>Free Courses</h3>
+                            <a href="https://www.udemy.com/topic/java/" class="btn">Go</a>
+                        </div>
+                        <div class="box book-box">
+                            <i class="bi bi-book"></i>
+                            <h3>Free E-Books</h3>
+                            <a href="https://www.onlineprogrammingbooks.com/free-java-books/" class="btn">Go</a>
+                        </div>
+                        <div class="box youtube-box">
+                            <i class="bi bi-youtube"></i>
+                            <h3>Videos</h3>
+                            <a href="https://www.youtube.com/playlist?list=PLqq-6Pq4lTTa9YGfyhyW2CqdtW9RtY-I3" class="btn">Go</a>
+                        </div>
+                        <div class="box docs-box">
+                            <i class="bi bi-file-earmark-post-fill"></i>
+                            <h3>Docs</h3>
+                            <a href="https://docs.oracle.com/en/java/" class="btn">Go</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+{% include "base.html" %}
+{% endblock %}

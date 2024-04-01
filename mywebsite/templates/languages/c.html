@@ -1,0 +1,108 @@
+{% extends "header.html" %}
+
+{% block title %}
+Coder's Paradise | C Programming
+{% endblock %}
+
+{% block content %}
+
+<div class="floating-wrapper">
+    <div class="floating-container">
+        <h1>C Programming</h1>
+    </div>
+    <div class="floating-container">
+        <div class="section-container">
+            <!-- C info section -->
+            <section class="section-left">
+                <div class="inner-div">
+                    <h2 class="highlight-text">C</h2>
+                    <p>
+                        C is a general-purpose, procedural programming language developed by Dennis Ritchie at Bell Labs in the early 1970s. It is one of the most widely used programming languages and forms the basis of many other programming languages, including C++, Java, and Python.
+                        C is known for its efficiency, flexibility, and portability, making it suitable for developing system software, operating systems, embedded systems, and more. It provides low-level access to memory and hardware, allowing developers to write code that interacts closely with the underlying hardware architecture.
+                        <span class="text-trendy-underline">C's syntax is concise and straightforward, consisting of a small set of keywords and constructs. It follows a procedural programming paradigm, emphasizing functions and modular code organization.</span>
+                        C programs are compiled into machine code, making them fast and efficient. However, this also means that C programs are less portable than interpreted languages like Python or JavaScript, as they need to be recompiled for different platforms.
+                        <span class="text-trendy-underline">Despite its age, C remains a popular choice for systems programming and other performance-critical applications due to its speed, control, and direct access to hardware.</span>
+                    </p>
+                    <hr>
+                    <h4 class="highlight-text">Key Features:</h4>
+                    <ul>
+                        <li>
+                            <strong>Efficiency:</strong> C programs are fast and efficient, making them suitable for performance-critical applications.
+                        </li>
+                        <li>
+                            <strong>Portability:</strong> While less portable than interpreted languages, C programs can run on various platforms with minor modifications.
+                        </li>
+                        <li>
+                            <strong>Low-Level Access:</strong> C provides low-level access to memory and hardware, allowing developers to write code that interacts closely with the underlying hardware architecture.
+                        </li>
+                        <li>
+                            <strong>Procedural Paradigm:</strong> C follows a procedural programming paradigm, emphasizing functions and modular code organization.
+                        </li>
+                    </ul>
+
+                    <hr>
+                    <h4 class="highlight-text">Domains Used In</h4>
+                    <ul>
+                        <li>System Programming</li>
+                        <li>Operating Systems</li>
+                        <li>Embedded Systems</li>
+                        <li>Device Drivers</li>
+                        <li>Compilers</li>
+                        <li>Network Programming</li>
+                        <li>And more.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div style="padding-top: 20px;"></div>
+
+            <!-- Links section -->
+            <section class="link-section">
+                <!-- Links to download C -->
+                <div class="links-container">
+                    <div class="link-column">
+                        <h4>Download</h4>
+                        <a href="https://gcc.gnu.org/" target="_blank">Download C</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>IDE</h4>
+                        <a href="https://code.visualstudio.com/" target="_blank">C IDE</a>
+                    </div>
+                    <div class="link-column">
+                        <h4>Compiler</h4>
+                        <a href="https://www.tutorialspoint.com/compile_c_online.php" target="_blank">C Compiler</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources section -->
+            <section class="resources-section">
+                <div class="res-container">
+                    <h2 class="doc-heading">Resources</h2>
+                    <!-- Resource boxes -->
+                    <div class="box-container">
+                        <div class="box course-box">
+                            <h3>Free Courses</h3>
+                            <a href="https://www.udemy.com/course/introduction-to-the-c-language/" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box book-box">
+                            <h3>Free E-Books</h3>
+                            <a href="https://www.learn-c.org/" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box youtube-box">
+                            <h3>Videos</h3>
+                            <a href="https://www.youtube.com/playlist?list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM" class="btn" target="_blank">Go</a>
+                        </div>
+                        <div class="box docs-box">
+                            <h3>Docs</h3>
+                            <a href="https://en.cppreference.com/w/c" class="btn" target="_blank">Go</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+{% include "base.html" %}
+{% endblock %}

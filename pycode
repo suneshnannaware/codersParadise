@@ -1,0 +1,70 @@
+{% extends "header.html" %}
+
+{% block title %}
+Python
+{% endblock %}
+
+{% block content %}
+<section class="python-banner">
+    <img src="static/images/pythoncode.jpg" alt="Navbar Image">
+    <div class="banner-overlay">
+        <h1>Python</h1>
+    </div>
+</section>
+
+<section class="python-info">
+    <div class="container">
+        <h2>Python Programming</h2>
+        <p><p>
+        Python is a high-level programming language known for its simplicity and readability. Created by Guido van Rossum and first released in 1991, Python has since become one of the most popular programming languages worldwide, utilized in various domains such as web development, data science, artificial intelligence, scientific computing, and more. Its versatility, extensive standard library, and vibrant community contribute to its widespread adoption and continued relevance in the ever-evolving landscape of technology.
+        <br><br>
+        Python's development began in the late 1980s, and its design philosophy emphasizes code readability and simplicity, with an emphasis on clear, expressive syntax. The name "Python" was inspired by the British comedy group Monty Python, a nod to the language's playful and whimsical nature.
+        <br><br>
+        The language has undergone several major releases, with Python 2.x and Python 3.x being the most significant branches. Python 2.x, initially released in 2000, was the predominant version for many years. However, Python 3.x, introduced in 2008, brought significant improvements and backward-incompatible changes, eventually leading to a transition from Python 2 to Python 3 across the Python community. As of the latest updates, Python 2 has reached its end-of-life, with Python 3 being the recommended and actively maintained version.
+        <br>
+        <strong>Application Areas:</strong>
+        <ul>
+            <li><strong>Web Development:</strong> Python is widely used in web development, with frameworks like Django and Flask enabling the creation of dynamic, scalable web applications. Its simplicity and robustness make it a preferred choice for building backend systems, APIs, and content management systems.</li>
+            <li><strong>Data Science and Machine Learning:</strong> Python has emerged as a leading language in the field of data science and machine learning due to its extensive libraries and tools such as NumPy, pandas, scikit-learn, TensorFlow, and PyTorch. These libraries provide powerful capabilities for data analysis, manipulation, visualization, and building machine learning models.</li>
+            <li><strong>Scientific Computing:</strong> Python's versatility extends to scientific computing, with libraries like SciPy and matplotlib offering tools for numerical computation, optimization, and visualization. Researchers and scientists across various disciplines leverage Python for simulations, data analysis, and research projects.</li>
+            <li><strong>Automation and Scripting:</strong> Python's simplicity and cross-platform compatibility make it well-suited for automation tasks and scripting. It is commonly used for writing scripts to automate repetitive tasks, system administration, and batch processing.</li>
+            <li><strong>Game Development:</strong> Although not as prevalent as in other domains, Python is increasingly used in game development, particularly for indie and casual games. Libraries like Pygame provide frameworks for creating 2D games, while engines like Panda3D and Godot support 3D game development with Python scripting.</li>
+            <li><strong>Desktop GUI Applications:</strong> Python offers several GUI (Graphical User Interface) toolkits such as Tkinter, PyQt, and wxPython for building desktop applications with rich graphical interfaces. These frameworks enable developers to create cross-platform desktop applications for various purposes.</li>
+            <li><strong>Cybersecurity and Penetration Testing:</strong> Python's versatility and extensive libraries make it valuable in cybersecurity for tasks such as penetration testing, network scanning, malware analysis, and security tool development. Frameworks like Scapy and Metasploit leverage Python for security-related tasks.</li>
+        </ul>
+        </p>
+        </p>
+    </div>
+</section>
+
+<section class="next-section">
+    <div class="next-container">
+        <h2 class="doc-heading">Resources</h2>
+        <div class="box-container">
+            <div class="box">
+                <i class="bi bi-globe"></i>
+                <h3>Free Courses</h3>
+                <a href="https://www.edx.org/learn/python/harvard-university-cs50-s-introduction-to-programming-with-python" class="btn">Go</a>
+            </div>
+            <div class="box">
+                <i class="bi bi-book"></i>
+                <h3>Free E-Books</h3>
+                <a href="https://wiki.python.org/moin/PythonBooks" class="btn">Go</a>
+            </div>
+            <div class="box">
+                <i class="bi bi-youtube"></i>
+                <h3>Videos</h3>
+                <a href="https://www.youtube.com/playlist?list=PLWKjhJtqVAbnqBxcdjVGgT3uVR10bzTEB" class="btn">Go</a>
+            </div>
+            <div class="box">
+                <i class="bi bi-file-earmark-post-fill"></i>
+                <h3>Docs</h3>
+                <a href="https://docs.python.org/3/" class="btn">Go</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% include "base.html" %}
+{% endblock %}

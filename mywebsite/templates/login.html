@@ -1,0 +1,50 @@
+{% extends "header.html" %}
+{% block title %}
+Coder's Paradise | Login
+{% endblock %}
+{% block content %}
+
+
+<div class="login-container">
+  <div class="blur-container">
+    <div class="wrapper">
+      <form class='loginform' method="POST">
+        <h3 class="log-h" align="center">LOG IN</h3>
+        <div class="form-group">
+
+          <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  placeholder="Enter email"
+          />
+                    <span id="emailError" class="error-message"><i class="bi bi-exclamation-circle error-icon"></i>Email is Required</span>
+
+        </div>
+
+        <div class="form-group">
+          <input
+                  type="password"
+                  class="form-control"
+                  id="password"
+                  name="password"
+                  placeholder="Enter password"
+          />
+                    <span id="passwordError" class="error-message"><i class="bi bi-exclamation-circle error-icon"></i>Password is Required</span>
+
+          <a href="#" id="forgotPasswordLink" class="right-align">Forgot password?</a>
+
+        </div>
+        <br />
+        <button type="submit" class="sign-button">Login</button>
+        <div class="links">
+          <a href="/signup" id="signupLink">New user? Sign up here</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+{% endblock %}
