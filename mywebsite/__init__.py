@@ -12,8 +12,7 @@ DB_NAME = 'mywebsite.db'
 
 def create_app():
     app = Flask(__name__)
-    # app.config['SECRET_KEY'] = 'codersparadise'
-    # app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{DB_NAME}'
+
 
     app.config['SECRET_KEY'] = os.getenv("SECRET_KEY")
     app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{os.getenv("DB_NAME")}'
